@@ -8,4 +8,4 @@ Yulia
 
 Sri Wana Amilah
 
-Rifan Fawaz S
+Rifan Fawaz Saefullah
