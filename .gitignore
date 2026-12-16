@@ -1,0 +1,7 @@
+
+.env
+db-data/
+redis-data/
+www/app/.env
+www/app/vendor/
+www/app/node_modules/
